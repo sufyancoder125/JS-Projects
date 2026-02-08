@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica;
+}
+
+body {
+  background: #f0f2f5;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.logo img {
+  width: 280px;
+  margin-bottom: 20px;
+}
+
+.regBox {
+  width: 450px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 3px 8px;
+}
+
+.content h2 {
+  text-align: center;
+}
+
+.content p {
+  text-align: center;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.inputs {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.inputs input {
+  width: 50%;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid gray;
+  font-size: 15px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #0866ff;
+}
+
+.dob p {
+  font-size: 12px;
+  color: gray;
+  margin-top: 10px;
+}
+
+.dateOfBirthBox {
+  display: flex;
+  gap: 10px;
+}
+
+.genderBox {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.genderBox label {
+  border: 1px solid gray;
+  padding: 8px;
+  border-radius: 6px;
+  width: 30%;
+  text-align: center;
+  cursor: pointer;
+}
+
+.emailPass {
+  margin-top: 15px;
+}
+
+.emailPass input {
+  margin-bottom: 10px;
+}
+
+.register {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.register button {
+  width: 50%;
+  padding: 10px;
+  background: #42b72a;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.register button:hover {
+  background: #2f8d1d;
+}
+
+@media (max-width: 450px) {
+  .regBox {
+    width: 95%;
+  }
+}
